@@ -11,7 +11,7 @@ const defaults = scene.getPhotos();
 const state = { copy: DEFAULT_COPY, photos: defaults.map(photo => ({...photo, blob:null})), settings:{...DEFAULT_SETTINGS}, muted:false };
 window.christmasPreferences = state.settings;
 const objectUrls = new Map();
-const music = new Audio('every-summertime.mp3'); music.loop = true; music.preload = 'auto';
+const music = new Audio('every-summertime.mp3?v=20261207-volume2'); music.loop = true; music.preload = 'auto';
 let revision = 0, dirty = false, saving = false, uploading = false, restoring = true, selectedSlot = 0, toastTimer;
 let musicUnlocked = false, lastPanel = '';
 function toast(message) {
