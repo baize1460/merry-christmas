@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Merry Christmas</title>
+  <meta name="description" content="银白粒子与十份回忆，组成属于你的圣诞星空。支持手势互动、照片上传与本地保存。">
+  <meta name="theme-color" content="#050509">
+  <link rel="icon" href="starlight.svg" type="image/svg+xml">
+  <link rel="preload" href="edwardian.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="photos.css"><link rel="stylesheet" href="gestures.css"><link rel="stylesheet" href="customize.css"><link rel="stylesheet" href="final.css">
+</head>
+<body>
+  <main class="scene">
+    <canvas id="sky" aria-label="银白粒子圣诞树、闪烁恒星与流星夜空"></canvas>
+    <div id="photo-targets" aria-label="星空照片"></div>
+    <aside class="guide" aria-label="手势指南">
+      <div class="guide-head"><span class="guide-title">手势指南</span><button class="gesture-toggle" id="gesture-toggle" type="button" aria-pressed="false">开启手势</button></div>
+      <div class="gesture-list"><span class="gesture-item" data-gesture="open">✋ 散入星海</span><i></i><span class="gesture-item" data-gesture="pinch">🤏 拾取回忆</span><i></i><span class="gesture-item" data-gesture="fist">✊ 重聚星光</span></div>
+      <span id="gesture-status" role="status">正在准备手势 · 画面仅在本机识别</span>
+    </aside>
+    <div class="scene-controls" id="scene-controls" aria-label="场景操作">
+      <span class="scene-controls-title">场景操作</span>
+      <button id="scatter" type="button">散开成星云</button>
+      <button id="gather" type="button" disabled>汇聚成树</button>
+      <button id="nearest-photo" type="button">查看最近照片</button>
+      <span id="scene-status" role="status" aria-live="polite">圣诞树</span>
+    </div>
+    <section class="greeting">
+      <h1><span>Merry</span><span>Christmas</span></h1>
+
+      <p id="greeting-text">雪落檐角梅初绽，星灯映窗岁安澜，<br>遥祝此夕，圣诞愉欢。</p>
+    </section>
+    <nav class="toolbar" aria-label="场景操作">
+      <button data-panel="upload"><svg viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5h16v-5"/></svg><span>上传</span></button>
+      <button id="sound" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="m11 4-6 5H2v6h3l6 5zM15 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></svg><span>声音</span></button>
+      <button data-panel="copy"><svg viewBox="0 0 24 24"><path d="M4 5h16M12 5v15M8 20h8"/></svg><span>文案</span></button>
+      <button data-panel="settings"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 17h16"/><circle cx="8" cy="7" r="3"/><circle cx="16" cy="17" r="3"/></svg><span>设置</span></button>
+      <span class="divider"></span>
+      <button id="save"><svg viewBox="0 0 24 24"><path d="M5 3h12l4 4v14H3V3zM7 3v6h10V3M7 21v-8h10v8"/></svg><span>保存</span></button>
+    </nav>
+    <div id="toast" role="status"></div>
+  </main>
+  <dialog id="panel">
+    <button class="close" aria-label="关闭">×</button>
+    <div id="panel-content"></div>
+  </dialog>
+  <dialog id="photo-viewer" aria-label="照片详情">
+    <button class="photo-close" type="button" aria-label="收回照片">×</button>
+    <figure class="photo-card">
+      <div class="photo-mount"><img id="large-photo" alt=""></div>
+      <figcaption><span class="photo-eyebrow">A MOMENT TO KEEP</span><h2 id="photo-title"></h2><p id="photo-description"></p></figcaption>
+    </figure>
+    <div class="photo-viewer-controls"><button id="previous-photo" type="button">上一张</button><span id="photo-counter"></span><button id="next-photo" type="button">下一张</button></div>
+    <p class="photo-help">再次捏合、点击空白处或按 Esc 收回照片</p>
+  </dialog>
+  <div id="gesture-cursor" class="gesture-cursor" aria-hidden="true"></div>
+  <noscript><p class="no-script">请开启浏览器的 JavaScript，以欣赏粒子星空与照片互动。</p></noscript>
+  <script src="scene.js"></script><script type="module" src="app.mjs"></script>
+  <script type="module" src="gestures.mjs"></script>
+</body>
+</html>
+
+
+
+
+

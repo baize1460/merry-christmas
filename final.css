@@ -1,0 +1,19 @@
+/* Final composition and input polish. */
+#photo-targets{z-index:1}.guide,.greeting{z-index:2}.toolbar{z-index:3}#toast{z-index:4}
+#scene-controls{display:none}#scene-controls.in-settings{display:flex;flex-wrap:wrap;gap:7px;padding-top:18px;margin-top:22px;border-top:1px solid #ffffff14}
+.scene-controls-title{flex-basis:100%;color:#a08aaa;font-size:12px;margin-bottom:4px}
+.scene-controls button{flex:1;white-space:nowrap;padding:10px 8px;border:1px solid #b59ac23a;border-radius:8px;background:#241b2d;color:#d9c6e3;font-size:12px;transition:background .2s}
+.scene-controls button:hover:enabled{background:#3c2b46}.scene-controls button:disabled{opacity:.35;cursor:default}
+#scene-controls #scene-status{position:static;flex-basis:100%;color:#8f7c9b;font-size:11px;margin-top:6px}
+.scene{min-height:100svh}.scene>canvas{touch-action:manipulation}.greeting{max-width:calc(100% - 38px)}
+.toolbar button:active{background:#ffffff15;transform:translateY(1px)}.toolbar #sound svg{transition:opacity .2s}
+.toolbar #sound.is-muted svg{stroke:#d4a6c9}.toolbar #sound.is-muted:before{content:'';position:absolute;width:24px;height:1px;background:#c49aaf;transform:translateY(-10px) rotate(-45deg);pointer-events:none}
+.toolbar #sound{position:relative}.photo-hit{touch-action:manipulation}.photo-viewer-controls button,.photo-close{min-height:40px}
+.photo-help{text-align:center;line-height:1.8}.no-script{position:fixed;inset:40% 20px auto;text-align:center;color:#d7c5e0;font-size:15px;z-index:5}
+.text-input,textarea,select{color-scheme:dark}.text-input,textarea{transition:border-color .2s}.text-input:hover,textarea:hover{border-color:#b39ab34d}
+.choose-photos small{line-height:1.6;text-align:center}.slot[aria-pressed=true] .slot-name{color:#ead6f1}.wide-panel{overscroll-behavior:contain}
+.guide:after{content:'双击空白切换形态 · 点击照片查看';display:block;margin-top:8px;text-align:right;color:#7d6d87;font-size:10px;letter-spacing:.5px}
+@media(max-width:700px){.toolbar{bottom:calc(24px + env(safe-area-inset-bottom,0px))}.greeting{bottom:calc(155px + env(safe-area-inset-bottom,0px))}.guide:after{font-size:9px}.photo-viewer-controls{gap:21px}}
+@media(max-width:420px){h1{font-size:68px}.greeting p{font-size:11px;letter-spacing:1.2px}.greeting{bottom:calc(143px + env(safe-area-inset-bottom,0px))}.toolbar button{width:48px}.guide{right:16px;top:20px}.guide .gesture-list{gap:4px}.guide span.gesture-item{font-size:9px}.guide #gesture-status{font-size:9px}.photo-grid{grid-template-columns:repeat(5,minmax(0,1fr))}.slot-name{font-size:9px}.photo-card{width:min(310px,calc(100vw - 54px),52svh)}}
+@media(max-height:590px) and (min-width:700px){.guide{top:20px;right:24px}.greeting{bottom:45px;left:5%}h1{font-size:76px;margin-bottom:15px}.greeting p{font-size:12px}.toolbar{bottom:22px;right:24px}.toolbar button{height:52px;width:53px}.photo-mount img{height:33svh}.photo-card figcaption{padding-top:12px}.photo-eyebrow{display:none}.photo-card{padding-bottom:18px}.photo-card h2{font-size:18px;margin-bottom:6px}.photo-card p{font-size:12px}.photo-help{display:none}#photo-viewer[open]{gap:9px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}

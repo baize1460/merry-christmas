@@ -1,0 +1,15 @@
+Temporary winter photographs for the stage 2 tree ornaments, downloaded from Unsplash image CDN:
+https://images.unsplash.com/photo-1418985991508-e47386d96a71
+https://images.unsplash.com/photo-1483664852095-d6cc6870702d
+https://images.unsplash.com/photo-1482517967863-00e15c9b44be
+Gift and bell particle ornaments are generated locally in scene.js, not copied from reference pictures.
+https://images.unsplash.com/photo-1457269449834-928af64c684d
+https://images.unsplash.com/photo-1478265409131-1f65c88f965c
+https://images.unsplash.com/photo-1500530855697-b586d89ba3ee
+https://images.unsplash.com/photo-1470770841072-f978cf4d019e
+https://images.unsplash.com/photo-1464822759023-fed622ff2c3b
+https://images.unsplash.com/photo-1441974231531-c6227db76b6e
+https://images.unsplash.com/photo-1469474968028-56623f02e42e
+
+Background music: extracted from the user-provided screen recording (2026-12-06 160711.mp4), audio track only. Added 3-second fade-in and 4-second fade-out for repeating playback.
+Removed 2.6 seconds of leading recording silence; retained the remaining music content.
